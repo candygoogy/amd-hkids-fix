@@ -82,10 +82,6 @@ In April 2023, Steam user tthiele65 [reported](https://steamcommunity.com/app/10
 
 This is an independent workaround, not an AMD product. Use it at your own risk; **Undo** puts everything back.
 
-## Saying thanks
-
-The fix is free and stays free. If it helped and you want to say thanks, there's a Sponsor button at the top of this page. It's never expected.
-
 ## License
 
 [MIT](LICENSE)
